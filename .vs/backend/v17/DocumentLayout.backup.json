@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\desk\\AIcode\\AutoAi\\backend\\example\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{366A1ECB-3399-4C13-864B-DBD70E2C1B81}|backend\\backend.csproj|d:\\desk\\aicode\\autoai\\backend\\example\\backend\\backend\\service\\syslogdiffservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366A1ECB-3399-4C13-864B-DBD70E2C1B81}|backend\\backend.csproj|solutionrelative:backend\\service\\syslogdiffservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{366A1ECB-3399-4C13-864B-DBD70E2C1B81}|backend\\backend.csproj|d:\\desk\\aicode\\autoai\\backend\\example\\backend\\backend\\sqlsugarsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{366A1ECB-3399-4C13-864B-DBD70E2C1B81}|backend\\backend.csproj|solutionrelative:backend\\sqlsugarsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SqlSugarSetup.cs",
+              "DocumentMoniker": "D:\\desk\\AIcode\\AutoAi\\backend\\example\\backend\\backend\\SqlSugarSetup.cs",
+              "RelativeDocumentMoniker": "backend\\SqlSugarSetup.cs",
+              "ToolTip": "D:\\desk\\AIcode\\AutoAi\\backend\\example\\backend\\backend\\SqlSugarSetup.cs",
+              "RelativeToolTip": "backend\\SqlSugarSetup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T07:14:34.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SysLogDiffService.cs",
+              "DocumentMoniker": "D:\\desk\\AIcode\\AutoAi\\backend\\example\\backend\\backend\\service\\SysLogDiffService.cs",
+              "RelativeDocumentMoniker": "backend\\service\\SysLogDiffService.cs",
+              "ToolTip": "D:\\desk\\AIcode\\AutoAi\\backend\\example\\backend\\backend\\service\\SysLogDiffService.cs",
+              "RelativeToolTip": "backend\\service\\SysLogDiffService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T07:13:38.417Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
