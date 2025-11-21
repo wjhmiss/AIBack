@@ -9,6 +9,7 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.8" />
     <PackageReference Include="NewLife.Redis" Version="6.4.2025.1113" />
+    <PackageReference Include="Scalar.AspNetCore" Version="2.11.0" />
     <PackageReference Include="SqlSugarCore" Version="5.1.4.210" />
     <PackageReference Include="System.Text.Json" Version="10.0.0" />
     <PackageReference Include="Yitter.IdGenerator" Version="1.0.14" />

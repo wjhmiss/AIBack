@@ -278,7 +278,7 @@ public static class SqlSugarSetup
                 {
                     var tAtt = entityType.GetCustomAttribute<TenantAttribute>();
                     if (tAtt != null && tAtt.configId.ToString() != config.ConfigId) continue;
-                    if (tAtt == null && config.ConfigId != SqlSugarConst.ConfigId) continue;
+                    // if (tAtt == null && config.ConfigId != SqlSugarConst.ConfigId) continue;
 
                     if (entityType.GetCustomAttribute<SplitTableAttribute>() == null)
                         dbProvider.CodeFirst.InitTables(entityType);
@@ -338,7 +338,7 @@ public sealed class SnowIdOptions : IdGeneratorOptions
 /// <summary>
 /// 数据库配置选项
 /// </summary>
-public sealed class DbConnectionOptions 
+public sealed class DbConnectionOptions
 {
     /// <summary>
     /// 数据库集合

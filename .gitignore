@@ -1,0 +1,72 @@
+# Binaries for programs and libraries
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.dylib
+
+# Object files
+*.o
+*.obj
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Project files
+*.csproj.user
+*.user
+*.suo
+*.sln.docstates
+
+# Visual Studio
+.vs/
+[Oo]ut/
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+
+# Visual Studio 2015/2017 cache/options directory
+.vs/
+
+# Visual Studio 2017 auto generated files
+*.vsidx
+*.dbmdl
+*.pbi
+
+# Visual Studio 2019+ cache/options directory
+.vs/
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# MSBuild
+*.msbuild.log
+*.msbuild.err
+
+# .NET Core
+project.lock.json
+*.db
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Project specific ignores
+backend/bin/
+backend/obj/

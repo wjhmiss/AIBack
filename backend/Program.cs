@@ -1,8 +1,10 @@
-
 using SAA.NET.Core;
 using SqlSugar;
 using System.Configuration;
 using Yitter.IdGenerator;
+using service;
+using entity;
+using Scalar.AspNetCore;
 
 namespace backend
 {
@@ -18,7 +20,14 @@ namespace backend
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
             builder.Services.AddOpenApi();
 
+            // æ·»åŠ ç¼“å­˜
+            builder.Services.AddCache();
             
+            // åˆå§‹åŒ–æ•°æ®åº“è¿æ¥æ± 
+            builder.Services.AddSqlSugar();
+
+            // æ³¨å†ŒSysLogDiffServiceæœåŠ¡
+            builder.Services.AddScoped<SysLogDiffService>();
 
             var app = builder.Build();
 
@@ -26,21 +35,24 @@ namespace backend
             if (app.Environment.IsDevelopment())
             {
                 app.MapOpenApi();
+                // æ·»åŠ Scalar UIä¸­é—´ä»¶
+                app.MapScalarApiReference();
             }
 
             app.UseAuthorization();
 
-            //»º´æ
-            builder.Services.AddCache();
-            
-            // ³õÊ¼»¯Êı¾İ¿âÁ¬½Ó³Ø
-            builder.Services.AddSqlSugar();
-
-            // Ñ©»¨Id
+            // é›ªèŠ±Id
             var snowIdOptions = new SnowIdOptions();
             configuration?.GetSection("SnowId").Bind(snowIdOptions);
             YitIdHelper.SetIdGenerator(snowIdOptions);
             //end
+
+            // æ·»åŠ Minimal APIç«¯ç‚¹
+            app.MapGet("/SysLogDiff", async (SysLogDiffService sysLogDiffService) =>
+            {
+                var result = await sysLogDiffService.GetAll();
+                return Results.Ok(result);
+            });
 
             app.Run();
         }
